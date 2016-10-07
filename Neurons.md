@@ -1,0 +1,19 @@
+- **Name**: {*animal*}cellinfo.mat
+#### Cell Information (aka Neuron Information) ####
+- **Description**: Defines basic measured characteristics of each neuron such as Spike Width and Mean Rate.
+- **Format**:
+    - 1 x {*Number of days*} Matlab-cell
+        - 1 x {*Number of epochs*} Matlab-cell
+            - 1 x {*Number of tetrodes*} Matlab-cell
+                - 1 x {*Number of cells*} Matlab-cell
+                    - Cell Matlab-structure
+                        - spikewidth: width of spike (units?)
+                        - meanrate: mean rate of spikes (Hz)
+                        - numspikes: number of spikes
+                        - csi
+                        - propbursts
+                        - tag
+                        - descip
+                        - area - brain area
+                        - tag2
+                        - ...
