@@ -16,3 +16,7 @@ Data is in the Matlab format (.mat files). Each wiki page describes the file nam
   -  [Intermediate Processed Ripples](wiki/Ripples#intermediate-processed-ripples)
   -  [Candidate Ripples](wiki/Ripples#candidate-ripples)
 -  [Task Information](wiki/Task-Information#task-information)
+-  [Tetrode Information](wiki/Tetrodes-(also-sometimes-called-EEG))
+  -  [Tetrode Information](wiki/Tetrodes-(also-sometimes-called-EEG)#tetrode-information)
+  -  [LFP Information](wiki/Tetrodes-(also-sometimes-called-EEG)#eeg-information-aka-lfp-information)
+  -  [Ground LFP Information](wiki/Tetrodes-(also-sometimes-called-EEG)#eeg-ground-information-aka-lfp-ground-information)
