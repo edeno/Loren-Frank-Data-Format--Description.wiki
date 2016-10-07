@@ -10,3 +10,17 @@
                     - numcells: number of neurons recorded
                     - descrip: Identifies the type of tetrode - riptet, {brain_area}REF
                     - area: brain area
+
+#### EEG information (aka LFP Information) ####
+- **Name**: {*animal*}eeg{*day*}-{*epoch*}-{*tetrode*}.mat
+- **Description**: Gives the LFP for a given tetrode.
+- **Format**:
+    - 1 x {*Number of epochs*} Matlab-cell
+        - 1 x {*Number of tetrodes*} Matlab-cell
+            - EEG Matlab-structure
+                - descript - timestamps in hrs:min:sec
+                - fields - fields of data array
+                - starttime - in seconds
+                - samprate - sampling rate in Hz
+                - data - data array with columns corresponding to fields
+                - depth - depth of electrode
