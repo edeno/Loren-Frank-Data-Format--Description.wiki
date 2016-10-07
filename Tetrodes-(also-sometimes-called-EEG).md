@@ -24,3 +24,17 @@
                 - samprate - sampling rate in Hz
                 - data - data array with columns corresponding to fields
                 - depth - depth of electrode
+
+#### EEG ground information (aka LFP Ground Information) ####
+- **Name**: {*animal*}eeggrnd{*day*}-{*epoch*}-{*tetrode*}.mat
+- **Description**: Gives the LFP for a given ground tetrode (Ground wire located in the corpus collosum)
+- **Format**:
+    - 1 x {*Number of epochs*} Matlab-cell
+        - 1 x {*Number of tetrodes*} Matlab-cell
+            - EEG Matlab-structure
+                - descript - timestamps in hrs:min:sec
+                - fields - fields of data array
+                - starttime - in seconds
+                - samprate - sampling rate in Hz
+                - data - data array
+                - depth - depth of electrode
