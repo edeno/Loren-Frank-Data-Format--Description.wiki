@@ -1,3 +1,4 @@
+#### Task Information ####
 - **Name**: {*animal*}task{*day*}.mat
 - **Description**: Defines the different task epochs for a single experimental session
 - **Format**:
