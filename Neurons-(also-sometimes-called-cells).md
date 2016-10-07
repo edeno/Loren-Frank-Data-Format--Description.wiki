@@ -23,9 +23,9 @@
 - **Name**: {*animal*}spikes{*day*}.mat
 - **Description**: Gives the spike times and other relevant information at spike times.
 - **Format**:
-    - 1 x {*Day*} Matlab-cell
-        - 1 x {*Epoch Number*} Matlab-cell
-            - 1 x {*Tetrode Number*} Matlab-cell
+    - 1 x {*day*} Matlab-cell
+        - 1 x {*epoch number*} Matlab-cell
+            - 1 x {*tetrode number*} Matlab-cell
                 - Spike Matlab-structure
                     - data: Matlab-array of data described by fields
                     - descript
