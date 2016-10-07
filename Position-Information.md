@@ -1,3 +1,7 @@
+#### Raw Position Information ####
+- **Name**: {*animal*}pos{*day*}.mat
+- **Description**: Raw position data collected from the ccd camera.
+
 #### Position Information ####
 - **Name**: {*animal*}pos{*day*}.mat
 - **Description**: Position of animal on track. Derived from the rawpos data structures. Timestamps are in seconds.
