@@ -13,7 +13,7 @@
 
 #### EEG information (aka LFP Information) ####
 - **Name**: {*animal*}eeg{*day*}-{*epoch*}-{*tetrode*}.mat
-- **Description**: Gives the LFP for a given tetrode.
+- **Description**: Gives the recorded local field potential for a tetrode.
 - **Format**:
     - 1 x {*Number of epochs*} Matlab-cell
         - 1 x {*Number of tetrodes*} Matlab-cell
