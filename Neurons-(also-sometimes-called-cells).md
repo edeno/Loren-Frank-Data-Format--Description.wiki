@@ -1,4 +1,4 @@
-#### Cell Information (aka Neuron Information) ####
+#### Neuron Information ####
 - **Name**: {*animal*}cellinfo.mat
 - **Description**: Defines basic measured characteristics of each neuron such as Spike Width and Mean Rate.
 - **Format**:
