@@ -1,0 +1,13 @@
+- **Name**: {*animal*}task{*day*}.mat
+- **Description**: Defines the different task epochs for a single experimental session
+- **Format**:
+    - 1 x {*Number of days*} Matlab-cell
+        - 1 x {*Number of epochs*} Matlab-cell:
+            - task epoch Matlab-structure
+                - Type - type of epoch (sleep, run, rest)
+                - Linear coord: linearized positional coordinates? (only there if relevant to task epoch)
+                - Environment: type of running track
+                    -  lin: linear track
+                    -  wtr1: w-track
+                    -  postsleep: after sleeping
+                    -  presleep: before sleeping
