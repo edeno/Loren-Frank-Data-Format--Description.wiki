@@ -17,3 +17,26 @@
                         - area - brain area
                         - tag2
                         - ...
+
+
+#### Spike Information ####
+- **Name**: {*animal*}spikes{*day*}.mat
+- **Description**: Gives the spike times and other relevant information at spike times.
+- **Format**:
+    - 1 x {*Number of days*} Matlab-cell
+        - 1 x {*Number of epochs*} Matlab-cell
+            - 1 x {*Number of tetrodes*} Matlab-cell
+                - Spike Matlab-structure
+                    - data: Matlab-array of data described by fields
+                    - descript
+                    - fields: fields of data array
+                        - time: time of spike event in seconds
+                        - x: x-position of animal at spike
+                        - y: y-position of animal at spike
+                        - dir: head direction at spike
+                        - not_used: ???
+                        - amplitude: amplitude of highest variance channel
+                        - posindex: ???
+                        - x-sm: smoothed x-position of animal at spike
+                        - y-sm: smoothed y-position of animal at spike
+                        - dir-sm: smoothed head direction at spike
