@@ -28,3 +28,18 @@
 - **Name**: {*animal*}linpos{*day*}.mat
 - **Description**: Gives the animal's distance from a well (either at the starting position well or at the end of one of the arms). Derived from the pos data structure.
 - **Format**:
+
+#### Digital Input Output Information ####
+- **Name**: {*animal*}DIO{*day*}.mat
+- **Description**: The *DIO* cell gives arrival/departure times at the end of each arm of the maze (as indicated by the IR motion sensors at the end of the wells) and the start/stop times for the output trigger to the reward pump. Timestamps are in 100 µsec units.
+- **Format**:
+    - 1 x {*Number of days*}
+        - 1 x {*Number of epochs*}
+            - 1 x {*Number of DIO-board pins*}
+                - non-empty cells correspond to active pins
+                - there are two active pins for each reward well corresponding to either the IR motion sensor or the reward pump
+                - DIO structure
+                    - pulsetimes: start/stop time of activation
+                    - timesincelast: time since last activation
+                    - pulselength: duration of activation
+                    - pulseind: index of pulse
