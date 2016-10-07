@@ -15,3 +15,4 @@ Data is in the Matlab format (.mat files). Each wiki page describes the file nam
   -  [Beginning Processed Ripples](wiki/Ripples#beginning-processed-ripples)
   -  [Intermediate Processed Ripples](wiki/Ripples#intermediate-processed-ripples)
   -  [Candidate Ripples](wiki/Ripples#candidate-ripples)
+-  [Task Information](wiki/Task-Information#task-information)
