@@ -1,5 +1,5 @@
-- **Name**: {*animal*}cellinfo.mat
 #### Cell Information (aka Neuron Information) ####
+- **Name**: {*animal*}cellinfo.mat
 - **Description**: Defines basic measured characteristics of each neuron such as Spike Width and Mean Rate.
 - **Format**:
     - 1 x {*Number of days*} Matlab-cell
