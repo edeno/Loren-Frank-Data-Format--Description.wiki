@@ -6,8 +6,8 @@
 - **Name**: {*animal*}pos{*day*}.mat
 - **Description**: Position of animal on track. Derived from the rawpos data structures. Timestamps are in seconds.
 - **Format**:
-    - 1 x {*Day*}
-        - 1 x {*Epoch Number*}
+    - 1 x {*day*}
+        - 1 x {*epoch number*}
             - position structure
                 - arg: arguments used to derive the position structure from the rawpos information
                 - descript: description of the data in the position structure
@@ -33,9 +33,9 @@
 - **Name**: {*animal*}DIO{*day*}.mat
 - **Description**: The *DIO* cell gives arrival/departure times at the end of each arm of the maze (as indicated by the IR motion sensors at the end of the wells) and the start/stop times for the output trigger to the reward pump. Timestamps are in 100 µsec units.
 - **Format**:
-    - 1 x {*Day*}
-        - 1 x {*Epoch Number*}
-            - 1 x {*Number of DIO-board pins*}
+    - 1 x {*day*}
+        - 1 x {*epoch number*}
+            - 1 x {*number of DIO-board pins*}
                 - non-empty cells correspond to active pins
                 - there are two active pins for each reward well corresponding to either the IR motion sensor or the reward pump
                 - DIO structure
