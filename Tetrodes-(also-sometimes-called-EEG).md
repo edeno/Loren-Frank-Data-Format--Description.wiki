@@ -1,0 +1,12 @@
+#### Tetrode Information ####
+- **Name**: {*animal*}tetinfo.mat
+- **Description**: Gives basic information about each tetrode such as the depth and number of neurons recorded, lists the valid electrodes
+- **Format**:
+    - 1 x {*Number of days*} Matlab-cell
+        - 1 x {*Number of epochs*} Matlab-cell
+            - 1 x {*Number of tetrodes*} Matlab-cell
+                - Tetrode Matlab-structure
+                    - depth: depth of electrode
+                    - numcells: number of neurons recorded
+                    - descrip: Identifies the type of tetrode - riptet, {brain_area}REF
+                    - area: brain area
